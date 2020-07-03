@@ -1,4 +1,4 @@
-Here,we have imported keras and tensorflow modules,then read the diabetes.csv file and created sequential module,after that we need to add dense layers and check the accuracy
+Here,we have imported keras and tensorflow modules,then read the diabetes.csv file and created sequential model,after that we need to keep on adding dense layers and check if the accuracy is changing or not
 
 
 ![](https://github.com/SumanthMedavarapu/pythonDL1/blob/master/output/1.JPG)
